@@ -24,7 +24,8 @@ A feature não expõe API. A única interface é a tela da dashboard, e este é 
 ## Aparência
 
 - Mensagem centralizada na tela, na horizontal e na vertical.
-- Fundo branco, texto escuro, fonte padrão do sistema.
+- Fundo cinza claro `#e5e5e5`, cobrindo a janela inteira, e não branco (FR-006, SC-005).
+- Texto escuro `#1a1a1a`, legível sobre o fundo, na fonte padrão do sistema.
 - Em telas estreitas a mensagem quebra linha e continua inteira e legível, sem barra de rolagem horizontal.
 
 ## Fora da tela

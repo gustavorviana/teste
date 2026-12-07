@@ -6,7 +6,7 @@
 
 ## Summary
 
-A feature cria a versão mínima da dashboard: uma tela em branco cujo único conteúdo é a mensagem "Você não está logado, pois é um convidado.". Como não existe login, toda pessoa que abre a dashboard é convidada e vê a mesma tela.
+A feature cria a versão mínima da dashboard: uma tela vazia, de fundo cinza claro, cujo único conteúdo é a mensagem "Você não está logado, pois é um convidado.". Como não existe login, toda pessoa que abre a dashboard é convidada e vê a mesma tela.
 
 A abordagem técnica, decidida pelo dono, é uma página estática pura: um único `index.html` na raiz do repositório, com o CSS embutido, sem framework, build, dependências ou JavaScript. A página roda só localmente e é conferida por um roteiro manual.
 
@@ -26,7 +26,7 @@ A abordagem técnica, decidida pelo dono, é uma página estática pura: um úni
 
 **Performance Goals**: A mensagem aparece assim que a página abre, sem ação da pessoa (SC-003); como o texto está no próprio HTML, não há carregamento adicional
 
-**Constraints**: Exatamente um elemento visível (FR-003, SC-002); texto exato com acentuação correta, o que exige UTF-8 (FR-002); mensagem inteira e legível em telas de celular e de computador; sem publicação nesta feature
+**Constraints**: Exatamente um elemento visível (FR-003, SC-002); texto exato com acentuação correta, o que exige UTF-8 (FR-002); fundo cinza claro, distinto do branco, com texto escuro legível (FR-006, SC-005); mensagem inteira e legível em telas de celular e de computador; sem publicação nesta feature
 
 **Scale/Scope**: 1 tela, 1 arquivo, 1 mensagem fixa
 
@@ -74,7 +74,7 @@ O comportamento esperado está em [contracts/tela-dashboard.md](./contracts/tela
 - Ter `<title>Dashboard</title>`, que aparece só na aba do navegador.
 - Ter no `<body>` um único elemento de texto com a mensagem exata.
 - Centralizar a mensagem na horizontal e na vertical, ocupando a altura da janela, com uma margem interna para telas estreitas.
-- Usar fundo branco, texto escuro e a fonte padrão do sistema.
+- Usar fundo cinza claro `#e5e5e5` em toda a janela, texto escuro `#1a1a1a` e a fonte padrão do sistema (FR-006).
 - Não incluir JavaScript, links, imagens, favicon próprio nem recursos externos.
 
 ## Complexity Tracking

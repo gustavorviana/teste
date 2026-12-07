@@ -36,4 +36,4 @@
 - A seção "Key Entities" foi removida da spec porque a feature não envolve dados.
 - Revalidado após a mudança do fundo para cinza claro (FR-006, cenário 4, SC-005); todos os itens continuam passando.
 - O ponto final da mensagem e o fundo cinza claro são decisões do dono; a inicial maiúscula segue em Assumptions como proposta não contestada.
-- O plano (plan.md, research.md, quickstart.md, contracts/tela-dashboard.md) ainda descreve fundo branco e precisa ser atualizado.
+- O plano (plan.md, research.md, quickstart.md, contracts/tela-dashboard.md) foi atualizado para o fundo cinza claro.

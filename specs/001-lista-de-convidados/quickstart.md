@@ -26,8 +26,8 @@ Escolha uma das formas:
 |---|-------|--------------------|-------|
 | 1 | Abrir a dashboard. | A mensagem aparece de imediato, sem nenhuma ação. | FR-001, SC-003 |
 | 2 | Ler a mensagem e comparar com o texto do contrato. | O texto é exatamente "Você não está logado, pois é um convidado.", com acentos, inicial maiúscula e ponto final. | FR-002, SC-001 |
-| 3 | Observar o resto da tela. | Não há título, menu, botão, link, imagem nem outro texto. O restante é branco. | FR-003, FR-005, SC-002 |
-| 4 | Conferir a posição e o visual. | Mensagem centralizada, texto escuro sobre fundo branco. | Contrato de tela |
+| 3 | Observar o resto da tela. | Não há título, menu, botão, link, imagem nem outro texto. O restante da tela é vazio. | FR-003, FR-005, SC-002 |
+| 4 | Conferir a posição e o fundo, de preferência ao lado de uma janela de fundo branco. | Mensagem centralizada. O fundo é cinza claro em toda a janela, visivelmente distinto do branco, e o texto escuro é lido sem esforço. | FR-006, SC-005 |
 | 5 | Olhar a aba do navegador. | O título da aba é "Dashboard". | Contrato de tela |
 | 6 | Recarregar a página e abri-la em outra aba ou janela anônima. | A mesma mensagem, sem variação. | FR-004, SC-004 |
 | 7 | Estreitar a janela até a largura de um celular (ou usar o modo de dispositivo do navegador, por volta de 320 px). | A mensagem continua inteira e legível, sem barra de rolagem horizontal, e segue sendo o único conteúdo. | Edge case de tamanhos de tela |

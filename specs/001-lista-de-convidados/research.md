@@ -2,12 +2,12 @@
 
 **Feature**: `001-lista-de-convidados` | **Date**: 2026-12-07
 
-O repositório não tinha código nem stack definida, e a constituição do projeto ainda é o modelo sem preencher. Todas as decisões abaixo foram tomadas pelo dono da feature na conversa de planejamento. Não resta nenhum item NEEDS CLARIFICATION.
+O repositório não tinha código nem stack definida, e a constituição do projeto ainda é o modelo sem preencher. As decisões abaixo foram tomadas pelo dono da feature na conversa de planejamento e na spec, exceto o tom exato do cinza (item 6), que a spec deixa a cargo do plano. Não resta nenhum item NEEDS CLARIFICATION.
 
 ## 1. Tecnologia da dashboard
 
 - **Decision**: Página estática pura em HTML5 e CSS3, sem framework, sem build e sem dependências.
-- **Rationale**: A spec pede uma única mensagem em uma tela em branco (FR-002, FR-003). Uma página estática entrega isso sem nada para instalar, compilar ou manter.
+- **Rationale**: A spec pede uma única mensagem em uma tela vazia (FR-002, FR-003). Uma página estática entrega isso sem nada para instalar, compilar ou manter.
 - **Alternatives considered**:
   - React + Vite: traria build e dependências para exibir uma frase.
   - Next.js: traria servidor e rotas pensando em um login que está fora do escopo da spec.
@@ -32,11 +32,17 @@ O repositório não tinha código nem stack definida, e a constituição do proj
 
 ## 5. Aparência
 
-- **Decision**: Mensagem centralizada na tela (horizontal e verticalmente), fundo branco, texto escuro, fonte padrão do sistema.
-- **Rationale**: Atende "tela em branco com a mensagem" e o edge case de a mensagem aparecer inteira e legível em celular e computador.
-- **Alternatives considered**: Texto simples no canto superior esquerdo.
+- **Decision**: Mensagem centralizada na tela (horizontal e verticalmente), fundo cinza claro, texto escuro, fonte padrão do sistema.
+- **Rationale**: Atende a FR-006 e o edge case de a mensagem aparecer inteira e legível em celular e computador. O fundo cinza claro foi decidido pelo dono na spec, depois da primeira versão deste plano, que previa fundo branco.
+- **Alternatives considered**: Texto simples no canto superior esquerdo; fundo branco, substituído pela decisão do dono.
 
-## 6. Título da aba do navegador
+## 6. Tom do cinza e cor do texto
+
+- **Decision**: Fundo `#e5e5e5` e texto `#1a1a1a`.
+- **Rationale**: A spec deixa o tom exato a cargo do plano, desde que seja claramente cinza e mantenha o texto escuro legível. `#e5e5e5` é um cinza neutro que se distingue do branco a olho nu (SC-005) sem escurecer a tela. O contraste com `#1a1a1a` fica acima de 13:1, bem além do mínimo de 7:1 do nível AAA da WCAG.
+- **Alternatives considered**: Cinzas mais claros, como `#f5f5f5`, que em muitas telas se confundem com branco; cinzas mais escuros, como `#cccccc`, que já não seriam percebidos como "claro".
+
+## 7. Título da aba do navegador
 
 - **Decision**: `<title>` com o texto "Dashboard".
 - **Rationale**: Toda página HTML precisa de um `<title>`. Ele aparece só na aba do navegador, não na tela, então não fere a FR-003. "Dashboard" é neutro e não menciona login (FR-005).
