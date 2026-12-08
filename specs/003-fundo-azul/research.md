@@ -27,7 +27,7 @@ Não há pontos em aberto (nenhum NEEDS CLARIFICATION) no contexto técnico. As 
 ## Cor do texto
 
 - **Decision**: `#1a1a1a` a partir de 768px, sem mudança; `#ffffff` até 767px.
-- **Rationale**: As duas cores estão fixadas na spec (FR-003). O contraste é alto nos dois casos, bem acima do mínimo de 4,5:1 das WCAG para texto normal: cerca de 10:1 para o branco sobre `#1e3a8a`.
+- **Rationale**: As duas cores estão fixadas na spec (FR-003). O contraste fica bem acima do mínimo de 4,5:1 que o SC-003 exige (WCAG, texto normal) nos dois casos: cerca de 14:1 para `#1a1a1a` sobre `#dbeafe` e cerca de 10:1 para o branco sobre `#1e3a8a`.
 - **Alternatives considered**: Nenhuma; as cores foram definidas pelo dono.
 
 ## Verificação

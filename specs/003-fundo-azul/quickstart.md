@@ -21,7 +21,7 @@ Não há instalação, build nem servidor: basta abrir `index.html` no navegador
 
 ### Limite
 
-5. **Limite exato** (FR-001): com 767px de largura, o fundo é azul marinho e o texto é branco. Com 768px, o fundo é azul claro e o texto é escuro.
+5. **Limite exato** (FR-001): com 767px de largura, o fundo é azul marinho e o texto é branco. Com 768px, o fundo é azul claro e o texto é escuro. Em cada lado do limite, o contraste entre o texto e o fundo, lido no seletor de cores das ferramentas de desenvolvedor, é de pelo menos 4,5:1 (SC-003): cerca de 10:1 no azul marinho e cerca de 14:1 no azul claro.
 6. **Troca sem recarregar** (FR-006): arraste a largura da janela de um lado do limite para o outro, nos dois sentidos. O fundo e o texto trocam de cor sem recarregar a tela.
 
 ### Nas duas larguras

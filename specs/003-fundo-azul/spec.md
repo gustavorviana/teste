@@ -49,7 +49,7 @@ Os cenários 1 a 5 valem para janelas com 768px ou mais de largura.
 
 - **FR-001**: O fundo da dashboard DEVE ser azul marinho, na cor exata `#1e3a8a`, quando a janela tem até 767px de largura, e azul claro, na cor exata `#dbeafe`, quando tem 768px ou mais.
 - **FR-002**: O fundo DEVE cobrir a janela inteira, em qualquer tamanho de tela, sem área de outra cor, na cor que vale para a largura da janela.
-- **FR-003**: A mensagem DEVE ser legível sobre o fundo: texto branco `#ffffff` quando a janela tem até 767px de largura, e texto escuro, como antes da Revisão 1, quando tem 768px ou mais.
+- **FR-003**: A mensagem DEVE ser legível sobre o fundo: texto branco `#ffffff` quando a janela tem até 767px de largura, e texto escuro, como antes da Revisão 1, quando tem 768px ou mais. Legível é medido pelo limiar de contraste do SC-003.
 - **FR-004**: Além da cor do fundo e da cor do texto no mobile, nenhum outro aspecto da tela DEVE mudar: o texto da mensagem, a posição da mensagem e a ausência de outros elementos permanecem como estão.
 - **FR-005**: Para uma mesma largura de janela, o fundo e a cor do texto DEVEM ser os mesmos para toda pessoa e em toda abertura ou recarga da dashboard.
 - **FR-006**: Quando a largura da janela cruza o limite entre 767px e 768px (redimensionar a janela, girar o aparelho), as cores do fundo e do texto DEVEM acompanhar a nova largura, sem recarregar a tela.
@@ -60,7 +60,7 @@ Os cenários 1 a 5 valem para janelas com 768px ou mais de largura.
 
 - **SC-001**: Em 100% das aberturas da dashboard, o fundo exibido é azul marinho `#1e3a8a` em janelas com até 767px de largura e azul claro `#dbeafe` em janelas com 768px ou mais.
 - **SC-002**: Em uma inspeção visual, 100% da área da janela aparece na cor que vale para a largura: azul marinho em tela de celular, azul claro em tela de computador.
-- **SC-003**: A mensagem é lida sem esforço nas duas larguras: branca sobre o azul marinho, escura sobre o azul claro.
+- **SC-003**: A mensagem é lida sem esforço nas duas larguras: branca sobre o azul marinho, escura sobre o azul claro. Nas duas, o contraste entre a cor do texto e a cor do fundo é de pelo menos 4,5:1, o mínimo das WCAG para texto normal.
 - **SC-004**: A partir de 768px de largura, a tela é idêntica à de antes da Revisão 1. Até 767px, uma comparação com a tela de antes da Revisão 1 encontra exatamente duas diferenças: a cor do fundo e a cor do texto.
 
 ## Assumptions
