@@ -12,12 +12,12 @@
 
 - [x] CHK001 "Logo abaixo, sem outro elemento entre os dois" está definido de forma que se possa conferir objetivamente (ex.: espaçamento máximo entre mensagem, botão e texto)? [Clarity, Spec §FR-002, §FR-005, §SC-005]
 - [x] CHK002 "No topo da tela" e "na parte de cima" estão definidos com critério mensurável (ex.: distância da borda superior), e não só como posição relativa? [Ambiguity, Spec §FR-009, §FR-010]
-- [ ] CHK003 O FR-010 ("botão e texto ficam junto dela, no centro") é consistente com o plano, em que botão e texto ocupam outra linha da grade, abaixo da mensagem? Fica claro se só a mensagem ou o conjunto deve ficar centralizado na vertical? [Consistency, Spec §FR-010, Plan §Design]
+- [x] CHK003 O FR-010 ("botão e texto ficam junto dela, no centro") é consistente com o plano, em que botão e texto ocupam outra linha da grade, abaixo da mensagem? Fica claro se só a mensagem ou o conjunto deve ficar centralizado na vertical? [Consistency, Spec §FR-010, Plan §Design]
 - [x] CHK004 Está especificado que a mensagem não deve se deslocar quando o texto sobre o login aparece? [Gap, Spec §FR-010]
 
 ## Estilo e legibilidade
 
-- [ ] CHK005 A hierarquia visual entre título, mensagem, botão e texto sobre o login está definida com critérios mensuráveis, já que a spec deixa tamanho, cor e estilo para o plano? [Gap, Spec §Assumptions]
+- [x] CHK005 A hierarquia visual entre título, mensagem, botão e texto sobre o login está definida com critérios mensuráveis, já que a spec deixa tamanho, cor e estilo para o plano? [Gap, Spec §Assumptions]
 - [x] CHK006 "Legíveis sobre o fundo cinza claro" tem critério objetivo (ex.: razão de contraste mínima)? [Ambiguity, Spec §FR-012]
 
 ## Estados do botão
