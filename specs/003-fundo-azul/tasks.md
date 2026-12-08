@@ -41,18 +41,18 @@ Sem tarefas. Não há pré-requisito bloqueante, e a constituição em `.specify
 
 ### Implementation for User Story 1
 
-- [ ] T001 [US1] Em `index.html:9`, na regra `html`, trocar `background: #e5e5e5;` por `background: #dbeafe;` (FR-001, FR-002)
-- [ ] T002 [US1] Em `index.html:20`, na regra `body`, trocar `background: #e5e5e5;` por `background: #dbeafe;` (FR-001, FR-002; depende de T001, mesmo arquivo)
+- [X] T001 [US1] Em `index.html:9`, na regra `html`, trocar `background: #e5e5e5;` por `background: #dbeafe;` (FR-001, FR-002)
+- [X] T002 [US1] Em `index.html:20`, na regra `body`, trocar `background: #e5e5e5;` por `background: #dbeafe;` (FR-001, FR-002; depende de T001, mesmo arquivo)
 
 > T001 e T002 mudam juntas. Se só uma mudar, pode sobrar área cinza quando a janela for maior que o conteúdo (FR-002). Não alterar o texto da mensagem, a cor do texto (`#1a1a1a`), a posição, o título da aba nem o resto de `index.html` (FR-003, FR-004).
 
 ### Verification for User Story 1 (manual, roteiro do `quickstart.md`)
 
-- [ ] T003 [P] [US1] Cor do fundo (FR-001): abrir `index.html` e conferir, nas ferramentas de desenvolvedor, que o `background-color` calculado de `html` e de `body` é `rgb(219, 234, 254)`
-- [ ] T004 [P] [US1] Janela inteira (FR-002): abrir `index.html` em largura de celular e de computador, com a janela bem mais alta e mais larga que o conteúdo, e conferir que não há faixa nem borda de outra cor
-- [ ] T005 [P] [US1] Mensagem (FR-003, FR-004): em `index.html`, conferir que "Você não está logado, pois é um convidado." aparece em texto escuro, centralizada, inteira e legível, sem outro elemento na tela, e que o título da aba continua "Dashboard"
-- [ ] T006 [P] [US1] Recarga (FR-005): recarregar `index.html` e abri-lo de novo, e conferir que o fundo continua `#dbeafe`
-- [ ] T007 [P] [US1] Diferença única (SC-004): rodar `git diff main -- index.html` e conferir que o diff mostra só as duas linhas de `background`, de `#e5e5e5` para `#dbeafe`
+- [X] T003 [P] [US1] Cor do fundo (FR-001): abrir `index.html` e conferir, nas ferramentas de desenvolvedor, que o `background-color` calculado de `html` e de `body` é `rgb(219, 234, 254)`
+- [X] T004 [P] [US1] Janela inteira (FR-002): abrir `index.html` em largura de celular e de computador, com a janela bem mais alta e mais larga que o conteúdo, e conferir que não há faixa nem borda de outra cor
+- [X] T005 [P] [US1] Mensagem (FR-003, FR-004): em `index.html`, conferir que "Você não está logado, pois é um convidado." aparece em texto escuro, centralizada, inteira e legível, sem outro elemento na tela, e que o título da aba continua "Dashboard"
+- [X] T006 [P] [US1] Recarga (FR-005): recarregar `index.html` e abri-lo de novo, e conferir que o fundo continua `#dbeafe`
+- [X] T007 [P] [US1] Diferença única (SC-004): rodar `git diff main -- index.html` e conferir que o diff mostra só as duas linhas de `background`, de `#e5e5e5` para `#dbeafe`
 
 **Checkpoint**: A User Story 1 está completa e verificável sozinha.
 
