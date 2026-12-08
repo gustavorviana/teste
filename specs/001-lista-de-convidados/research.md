@@ -7,7 +7,7 @@ O repositório não tinha código nem stack definida, e a constituição do proj
 ## 1. Tecnologia da dashboard
 
 - **Decision**: Página estática pura em HTML5 e CSS3, sem framework, sem build e sem dependências.
-- **Rationale**: A spec pede uma única mensagem em uma tela vazia (FR-002, FR-003). Uma página estática entrega isso sem nada para instalar, compilar ou manter.
+- **Rationale**: A spec pede uma mensagem fixa de texto (FR-002) e, além dela, só admite os três elementos definidos pela 002-botao-entrar (FR-003), que não são entregues por esta feature. Uma página estática entrega isso sem nada para instalar, compilar ou manter.
 - **Alternatives considered**:
   - React + Vite: traria build e dependências para exibir uma frase.
   - Next.js: traria servidor e rotas pensando em um login que está fora do escopo da spec.
@@ -45,7 +45,7 @@ O repositório não tinha código nem stack definida, e a constituição do proj
 ## 7. Título da aba do navegador
 
 - **Decision**: `<title>` com o texto "Dashboard".
-- **Rationale**: Toda página HTML precisa de um `<title>`. Ele aparece só na aba do navegador, não na tela, então não fere a FR-003. "Dashboard" é neutro e não menciona login (FR-005).
+- **Rationale**: Toda página HTML precisa de um `<title>`. Ele aparece só na aba do navegador, não na tela, e por isso é distinto do título "Dashboard" visível que a FR-003 admite e a 002-botao-entrar define. "Dashboard" é neutro e coincide com esse título visível.
 - **Alternatives considered**: "Modo convidado" e a própria mensagem.
 
 ## Cuidados técnicos decorrentes das decisões
