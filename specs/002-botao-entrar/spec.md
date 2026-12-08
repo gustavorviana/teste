@@ -72,7 +72,7 @@ Uma pessoa abre a dashboard e vê, no topo da tela, o título "Dashboard", que i
 - **FR-007**: O clique em "Entrar" NÃO DEVE levar a pessoa a outra tela, abrir janela, pedir dados nem identificar a pessoa. Ela continua convidada.
 - **FR-008**: A dashboard NÃO DEVE lembrar que o botão foi clicado: a cada abertura ou recarga, a tela volta ao estado inicial, sem o texto sobre o login.
 - **FR-009**: A dashboard DEVE exibir o título "Dashboard", com inicial maiúscula, no topo da tela, visível desde a abertura.
-- **FR-010**: A mensagem do modo convidado DEVE continuar centralizada na tela, na horizontal e na vertical; o botão e o texto sobre o login ficam junto dela, no centro, e o título fica separado, na parte de cima.
+- **FR-010**: A mensagem do modo convidado DEVE continuar centralizada na tela, na horizontal e na vertical; o botão e o texto sobre o login ficam logo abaixo dela, e o título fica separado, na parte de cima.
 - **FR-011**: O botão "Entrar" DEVE poder ser acionado também pelo teclado, com o mesmo resultado do clique.
 - **FR-012**: Título, botão e texto sobre o login DEVEM ser legíveis sobre o fundo cinza claro da dashboard.
 - **FR-013**: A tela DEVE ser a mesma para toda pessoa que abre a dashboard, com o mesmo comportamento do botão.

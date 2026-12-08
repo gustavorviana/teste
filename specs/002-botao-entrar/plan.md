@@ -86,8 +86,12 @@ O comportamento esperado está em [contracts/tela-dashboard.md](./contracts/tela
   - Linha 2: a mensagem do modo convidado. Como as linhas 1 e 3 têm a mesma altura, a mensagem fica no centro vertical da tela.
   - Linha 3: o bloco do botão e do texto, alinhado ao topo da linha, logo abaixo da mensagem.
 - A mensagem não se desloca quando o texto aparece, porque ele ocupa espaço da linha 3.
-- Em tela baixa, as linhas crescem até caber o conteúdo e a página rola; nada se sobrepõe.
+- A centralização vertical da mensagem e a ausência de deslocamento valem enquanto o conteúdo cabe na janela, isto é, enquanto o bloco do botão e do texto cabe na linha 3. Em tela baixa demais para caber tudo, as linhas crescem até caber o conteúdo e a página rola: a mensagem pode sair do centro vertical e subir quando o texto aparece, e vale só o edge case de tela baixa da spec (nada se sobrepõe e todo o conteúdo é alcançável pela rolagem). Isso não é falha do FR-010.
 - Título e texto sobre o login em `#1a1a1a`, a cor da mensagem. Botão com fundo `#1a1a1a`, texto `#e5e5e5` e a fonte da página.
+- Hierarquia visual, pelos tamanhos e pesos de fonte:
+  - Título: o tamanho e o peso padrão do `<h1>` no navegador, `2em` (o dobro do tamanho base) em negrito. É o maior elemento da tela.
+  - Mensagem do modo convidado, rótulo do botão e texto sobre o login: o tamanho base da página (`1em`, sem `font-size` próprio), em peso normal. O botão usa `font: inherit`, para não ficar com a fonte menor que o navegador dá aos botões.
+  - Nenhuma regra de CSS define outro `font-size` ou `font-weight`.
 - O indicador de foco padrão do navegador no botão é mantido.
 - Nenhuma regra de CSS define `display` no texto sobre o login, para não anular o atributo `hidden`.
 

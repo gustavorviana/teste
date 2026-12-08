@@ -61,12 +61,12 @@ Não há setup: o `index.html` já existe (criado pela 001) e a feature não tra
 
 **Goal**: título "Dashboard" no topo da tela, com a mensagem ainda centralizada.
 
-**Independent Test**: abrir a dashboard e conferir o título no topo e a mensagem centralizada (passos 1 e 10 do quickstart).
+**Independent Test**: abrir a dashboard e conferir o título no topo e a mensagem centralizada (passos 1, 5 e 10 do quickstart).
 
 ### Implementation for User Story 2
 
-- [ ] T007 [US2] Em `index.html`, adicionar `<h1>Dashboard</h1>` como primeiro filho do `<body>`, na linha 1 da grade (`grid-row: 1`, `align-self: start`), centralizado na horizontal, em `#1a1a1a`, com `margin: 0`, quebra de linha e `max-width: 100%` (FR-009, FR-010, FR-012). Não alterar o `<title>` da aba.
-- [ ] T008 [US2] Conferir manualmente os passos 1 e 10 do [quickstart.md](./quickstart.md): título visível no topo desde a abertura, mesmo texto após o clique, mensagem no centro vertical sem se mover quando o texto aparece, e leitura sem esforço de título, botão e texto sobre o fundo cinza.
+- [ ] T007 [US2] Em `index.html`, adicionar `<h1>Dashboard</h1>` como primeiro filho do `<body>`, na linha 1 da grade (`grid-row: 1`, `align-self: start`), centralizado na horizontal, em `#1a1a1a`, com o tamanho e o peso padrão do `<h1>` (`2em`, negrito; sem `font-size` nem `font-weight` próprios), `margin: 0`, quebra de linha e `max-width: 100%` (FR-009, FR-010, FR-012). Não alterar o `<title>` da aba.
+- [ ] T008 [US2] Conferir manualmente os passos 1, 5 e 10 do [quickstart.md](./quickstart.md): título visível no topo desde a abertura, mesmo texto após o clique, mensagem no centro vertical sem se mover quando o texto aparece (passo 5), e leitura sem esforço de título, botão e texto sobre o fundo cinza. A parte do botão e do texto sobre o login nos passos 5 e 10 depende da US1 pronta.
 
 **Checkpoint**: as duas histórias funcionam juntas.
 

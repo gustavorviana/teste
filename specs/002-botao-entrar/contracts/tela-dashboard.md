@@ -26,8 +26,9 @@ De cima para baixo (SC-005):
 ## Aparência
 
 - O título fica no topo da tela, centralizado na horizontal.
-- A mensagem do modo convidado fica centralizada na tela, na horizontal e na vertical, antes e depois do clique (FR-010).
+- A mensagem do modo convidado fica centralizada na tela, na horizontal e na vertical, antes e depois do clique (FR-010). Isso vale enquanto o conteúdo cabe na janela; em tela baixa demais para caber tudo, a mensagem pode sair do centro vertical e vale só a regra de tela baixa abaixo (nada se sobrepõe e tudo é alcançável pela rolagem).
 - O botão e o texto sobre o login ficam logo abaixo da mensagem, centralizados na horizontal.
+- Tamanhos: o título tem o dobro do tamanho base da página, em negrito (padrão do `<h1>`), e é o maior elemento da tela. A mensagem, o rótulo do botão e o texto sobre o login têm o tamanho base da página, em peso normal.
 - Fundo cinza claro `#e5e5e5`, como na 001. Título, mensagem e texto sobre o login em `#1a1a1a`. Botão com fundo `#1a1a1a` e rótulo `#e5e5e5` (FR-012).
 - Em telas estreitas os textos quebram linha, sem barra de rolagem horizontal. Em telas baixas a página rola na vertical; nenhum elemento cobre outro (SC-006).
 

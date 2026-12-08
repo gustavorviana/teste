@@ -35,7 +35,7 @@ Escolha uma das formas:
 | 9 | Clicar em "Entrar" e, em seguida, abrir a dashboard em outra aba. | A nova aba começa sem o texto sobre o login. | FR-008, FR-013 |
 | 10 | Conferir a leitura do título, do rótulo do botão e do texto sobre o login. | Os três são lidos sem esforço sobre o fundo cinza claro. | FR-012 |
 | 11 | Estreitar a janela até a largura de um celular (ou usar o modo de dispositivo do navegador, por volta de 320 px) e clicar em "Entrar". | Título, mensagem, botão e texto aparecem inteiros e legíveis, sem sobreposição e sem barra de rolagem horizontal. | SC-006 |
-| 12 | Reduzir a altura da janela até não caber tudo (por volta de 150 px), com o texto sobre o login visível. | O título não cobre a mensagem, o botão nem o texto; rolando a página, todo o conteúdo é alcançado. | Edge case de tela baixa |
+| 12 | Reduzir a altura da janela até não caber tudo (por volta de 150 px), com o texto sobre o login visível. | O título não cobre a mensagem, o botão nem o texto; rolando a página, todo o conteúdo é alcançado. Nessa altura a mensagem pode não estar no centro vertical; isso não é falha do FR-010. | Edge case de tela baixa |
 
 A feature está conforme quando os doze passos dão o resultado esperado.
 

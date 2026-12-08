@@ -35,5 +35,5 @@
 - Validação feita em uma iteração; todos os itens passaram.
 - A seção "Key Entities" foi removida da spec porque a feature não envolve dados.
 - As quatro decisões do dono (relação com a 001, novo clique, recarga e posição do título) estão em Assumptions.
-- A spec assume que a 001 permite título, botão e menção ao login; a revisão da 001 fica com o dono, na própria 001.
+- A spec da 001 ainda proíbe título, botão e menção ao login. O dono decidiu seguir com a 002 e revisar a 001 depois, na própria 001; a contradição está registrada na spec como pendência conhecida (Clarifications e Assumptions).
 - O acionamento pelo teclado (FR-011) não foi pedido pelo dono e está marcado em Assumptions como padrão adotado.
