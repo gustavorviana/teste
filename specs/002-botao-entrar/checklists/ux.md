@@ -10,15 +10,15 @@
 
 ## Ordem e posição dos elementos
 
-- [ ] CHK001 "Logo abaixo, sem outro elemento entre os dois" está definido de forma que se possa conferir objetivamente (ex.: espaçamento máximo entre mensagem, botão e texto)? [Clarity, Spec §FR-002, §FR-005, §SC-005]
-- [ ] CHK002 "No topo da tela" e "na parte de cima" estão definidos com critério mensurável (ex.: distância da borda superior), e não só como posição relativa? [Ambiguity, Spec §FR-009, §FR-010]
+- [x] CHK001 "Logo abaixo, sem outro elemento entre os dois" está definido de forma que se possa conferir objetivamente (ex.: espaçamento máximo entre mensagem, botão e texto)? [Clarity, Spec §FR-002, §FR-005, §SC-005]
+- [x] CHK002 "No topo da tela" e "na parte de cima" estão definidos com critério mensurável (ex.: distância da borda superior), e não só como posição relativa? [Ambiguity, Spec §FR-009, §FR-010]
 - [ ] CHK003 O FR-010 ("botão e texto ficam junto dela, no centro") é consistente com o plano, em que botão e texto ocupam outra linha da grade, abaixo da mensagem? Fica claro se só a mensagem ou o conjunto deve ficar centralizado na vertical? [Consistency, Spec §FR-010, Plan §Design]
-- [ ] CHK004 Está especificado que a mensagem não deve se deslocar quando o texto sobre o login aparece? [Gap, Spec §FR-010]
+- [x] CHK004 Está especificado que a mensagem não deve se deslocar quando o texto sobre o login aparece? [Gap, Spec §FR-010]
 
 ## Estilo e legibilidade
 
 - [ ] CHK005 A hierarquia visual entre título, mensagem, botão e texto sobre o login está definida com critérios mensuráveis, já que a spec deixa tamanho, cor e estilo para o plano? [Gap, Spec §Assumptions]
-- [ ] CHK006 "Legíveis sobre o fundo cinza claro" tem critério objetivo (ex.: razão de contraste mínima)? [Ambiguity, Spec §FR-012]
+- [x] CHK006 "Legíveis sobre o fundo cinza claro" tem critério objetivo (ex.: razão de contraste mínima)? [Ambiguity, Spec §FR-012]
 
 ## Estados do botão
 
@@ -26,7 +26,7 @@
 
 ## Telas pequenas e texto longo
 
-- [ ] CHK008 "Celular e computador", "inteiros e legíveis" e "tela baixa demais" têm larguras e alturas de referência, e o comportamento de quebra de linha está especificado para título, mensagem e texto sobre o login? [Clarity, Spec §SC-006, §Edge Cases]
+- [x] CHK008 "Celular e computador", "inteiros e legíveis" e "tela baixa demais" têm larguras e alturas de referência, e o comportamento de quebra de linha está especificado para título, mensagem e texto sobre o login? [Clarity, Spec §SC-006, §Edge Cases]
 
 ## Notes
 
