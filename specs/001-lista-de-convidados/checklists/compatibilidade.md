@@ -13,7 +13,7 @@
 - [ ] CHK001 O que conta como "navegadores atuais" está definido (navegadores e versões mínimas), e não apenas citado? [Clarity, Plan §Technical Context]
 - [ ] CHK002 "Celular" e "computador" têm faixas de largura definidas, ou a largura mínima suportada (o quickstart cita cerca de 320 px) consta como requisito? [Ambiguity, Spec §Edge Cases]
 - [ ] CHK003 "Mensagem inteira e legível" está quantificado (tamanho mínimo do texto, quebra de linha permitida, ausência de rolagem horizontal)? [Measurability, Spec §Edge Cases]
-- [ ] CHK004 "Cinza claro" e "texto escuro" estão definidos de modo verificável, ou a spec delega o tom ao plano de forma explícita e rastreável? [Clarity, Spec §FR-006]
+- [x] CHK004 "Cinza claro" e "texto escuro" estão definidos de modo verificável, ou a spec delega o tom ao plano de forma explícita e rastreável? [Clarity, Spec §FR-006]
 
 ## Ambientes de abertura
 
@@ -24,7 +24,7 @@
 
 - [ ] CHK007 A centralização da mensagem (horizontal e vertical), prevista no plano e no contrato, aparece na spec, ou está declarada como detalhe de design fora dela? [Gap, Spec §FR-003 / Plan §Design]
 - [ ] CHK008 Os critérios SC-001, SC-002 e SC-005 dizem em quais navegadores e dispositivos valem? "100% das pessoas" e "inspeção visual" ficam ambíguos sem esse recorte. [Measurability, Spec §SC-001, §SC-002, §SC-005]
-- [ ] CHK009 O título da aba ("Dashboard"), definido só no contrato, é compatível com "nenhum outro conteúdo" (FR-003)? A spec diz se o título da aba conta como conteúdo? [Conflict, Spec §FR-003 / Contrato §Fora da tela]
+- [x] CHK009 O título da aba ("Dashboard"), definido só no contrato, é compatível com "nenhum outro conteúdo" (FR-003)? A spec diz se o título da aba conta como conteúdo? [Conflict, Spec §FR-003 / Contrato §Fora da tela]
 
 ## Casos de borda
 
