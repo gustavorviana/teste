@@ -31,6 +31,17 @@
 - [ ] CHK010 "Nenhum outro aspecto muda" tem um limite verificável, como o conjunto de propriedades que ficam fixas? [Clarity, Spec §FR-004, SC-004]
 - [ ] CHK011 Os critérios comparam antes e depois de forma objetiva, ou "exatamente uma diferença" depende de julgamento visual? [Measurability, Spec §SC-002, SC-004]
 
+## Limite 767px/768px e largura da janela
+
+- [ ] CHK012 A unidade do limite (px de CSS, e não pixels físicos do aparelho) está explícita na spec? [Clarity, Spec §FR-001]
+- [ ] CHK013 "Até 767px" e "768px ou mais" cobrem toda a faixa de larguras? Há definição para larguras fracionárias entre 767px e 768px, como 767,5px em telas de alta densidade ou com zoom? [Coverage, Gap, Spec §FR-001]
+- [ ] CHK014 A largura que decide a cor está definida, como a largura da janela (viewport) ou a da área útil sem a barra de rolagem? [Ambiguity, Spec §FR-001, Assumptions]
+- [ ] CHK015 "Mobile" aparece sempre como "até 767px" na spec, ou algum trecho ainda o trata como tipo de aparelho? [Consistency, Spec §Revisão 1, FR-001]
+- [ ] CHK016 O caso da janela estreita no computador ou com zoom do navegador está definido de forma coerente com a regra "vale a largura da janela"? [Consistency, Spec §Edge Cases]
+- [ ] CHK017 Os valores 767px e 768px aparecem de forma idêntica na User Story, nas Edge Cases, em FR-001, FR-003 e FR-006, e em SC-001 e SC-004? [Consistency, Spec §FR-001, FR-003, FR-006, SC-001, SC-004]
+- [ ] CHK018 A troca ao cruzar o limite (FR-006) tem critério mensurável além de "sem recarregar", ou depende de julgamento visual? [Measurability, Spec §FR-006, cenário 8]
+- [ ] CHK019 A regra de decisão por largura está registrada como decisão do dono, com o limite de 767px, para que o plano não precise reinterpretá-la? [Traceability, Spec §Assumptions, Revisão 1]
+
 ## Notes
 
 - Mark items `[x]` only after review confirms the requirement-quality criterion is satisfied
