@@ -45,9 +45,9 @@ Sem tarefas. Não há armazenamento, entidades nem infraestrutura compartilhada 
 
 ## Phase 3: User Story 1 - Ver o aviso de modo convidado (Priority: P1) 🎯 MVP
 
-**Goal**: Quem abre a dashboard vê uma tela de fundo cinza claro com uma única mensagem: "Você não está logado, pois é um convidado."
+**Goal**: Quem abre a dashboard vê uma tela de fundo cinza claro com a mensagem "Você não está logado, pois é um convidado.". Esta feature entrega só a mensagem; a tela admite também o título "Dashboard", o botão "Entrar" e o texto "Login indisponível no momento.", definidos e entregues pela 002-botao-entrar.
 
-**Independent Test**: Abrir `index.html` (direto do arquivo e por servidor local) e conferir que a mensagem exata aparece, centralizada, sobre fundo cinza claro, e que não há mais nada na tela.
+**Independent Test**: Abrir `index.html` (direto do arquivo e por servidor local) e conferir que a mensagem exata aparece, centralizada, sobre fundo cinza claro, e que, além dela, a tela só tem os elementos definidos pela 002: o título "Dashboard", o botão "Entrar" e o texto "Login indisponível no momento.".
 
 ### Implementation for User Story 1
 
@@ -107,5 +107,6 @@ A US1 é a feature inteira e o próprio MVP. Não há histórias adicionais.
 ## Notes
 
 - Commitar após cada tarefa ou ao fim do grupo T001 a T003.
-- Não incluir nada além da mensagem na tela (FR-003): sem título visível, menu, botão, link ou imagem.
-- Não mencionar login nem cadastro (FR-005).
+- Esta feature entrega só a mensagem. Além dela, a tela admite apenas o título "Dashboard", o botão "Entrar" e o texto "Login indisponível no momento.", que são da 002-botao-entrar (FR-003); continuam proibidos menu, link, imagem, outro botão e outra explicação.
+- Fora o botão "Entrar" e o texto "Login indisponível no momento.", não oferecer cadastro, formulário de identificação nem outra forma de entrar (FR-005).
+- A T003 foi concluída quando a FR-003 e a FR-005 ainda exigiam a mensagem como único conteúdo. O "único `<p>`" da T003 é o que esta feature entrega e continua válido depois da Revisão 1 da spec; a tarefa não é reaberta.
