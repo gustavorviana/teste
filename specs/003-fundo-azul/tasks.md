@@ -120,4 +120,4 @@ Há uma só story, e ela é o MVP inteiro. Não há entregas posteriores.
 
 ## Phase 5: Convergence
 
-- [ ] T008 [US1] Abrir `index.html` num navegador, em largura de celular e de computador, com a janela bem mais alta e mais larga que o conteúdo, e conferir que o fundo `#dbeafe` cobre a janela inteira, sem faixa nem borda de outra cor; a conferência anterior foi só por leitura do código (`index.html:9` e `index.html:13-15`), sem navegador, per T004 / FR-002 (partial)
+- [X] T008 [US1] Abrir `index.html` num navegador, em largura de celular e de computador, com a janela bem mais alta e mais larga que o conteúdo, e conferir que o fundo `#dbeafe` cobre a janela inteira, sem faixa nem borda de outra cor; a conferência anterior foi só por leitura do código (`index.html:9` e `index.html:13-15`), sem navegador, per T004 / FR-002 (partial)
