@@ -59,3 +59,12 @@ Uma pessoa abre a dashboard. O fundo da tela é azul claro (`#dbeafe`) e cobre a
 - O texto escuro atual continua legível sobre o azul claro, portanto a cor do texto não precisa mudar.
 - Fora do escopo: qualquer mudança no texto da mensagem, na cor do texto, na posição dos elementos, no título da aba ou em qualquer outro aspecto da tela.
 - A constituição do projeto ainda é o modelo sem preencher, portanto não há princípios do projeto aplicados a esta spec.
+
+## Substituições
+
+Esta feature muda a cor de fundo entregue pela 001-lista-de-convidados. Só a cor do fundo é substituída; o restante da spec da 001 continua valendo, inclusive a mensagem em texto escuro e legível.
+
+- 001-lista-de-convidados FR-006: o fundo da tela passa a ser azul claro `#dbeafe`, no lugar do cinza claro; a mensagem continua em texto escuro, legível sobre esse fundo.
+- 001-lista-de-convidados SC-005: em uma inspeção visual, o fundo da tela é azul claro `#dbeafe`, e não mais cinza claro; a mensagem continua sendo lida sem esforço.
+- 001-lista-de-convidados User Story 1, cenário 4: ao observar o fundo da tela, a pessoa vê azul claro `#dbeafe`, e a mensagem está legível sobre ele. Na descrição da mesma story, "de fundo cinza claro" passa a ser "de fundo azul claro".
+- 001-lista-de-convidados Assumptions (fundo cinza claro decidido pelo dono e tom do cinza a cargo do plano): a cor do fundo passa a ser a cor exata `#dbeafe`, definida pelo dono; não há mais tom a escolher no plano.

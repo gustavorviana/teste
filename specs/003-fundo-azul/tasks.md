@@ -113,5 +113,5 @@ Há uma só story, e ela é o MVP inteiro. Não há entregas posteriores.
 ## Notes
 
 - Gate do checklist: `checklists/visual.md` tem os 11 itens (CHK001 a CHK011) desmarcados. O `/speckit-implement` lê o estado dos checkboxes como gate, então o dono precisa revisá-los e marcá-los, ou aceitar seguir com eles em aberto.
-- A spec não tem a seção `## Substituições`, embora a feature mude um comportamento já entregue (a cor de fundo `#e5e5e5`). Convém o dono declarar nela o que a feature substitui. Não há tarefa para isso, porque a spec é de outra etapa.
+- A feature muda um comportamento já entregue (o fundo cinza claro da 001-lista-de-convidados, hoje `#e5e5e5`). A seção `## Substituições` da spec declara o que é substituído. Não há tarefa para isso, porque a spec da 001 não é alterada.
 - Fazer commit depois de T001 e T002, ou ao fim da verificação.
