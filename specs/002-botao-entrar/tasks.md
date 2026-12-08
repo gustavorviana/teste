@@ -42,13 +42,13 @@ Não há setup: o `index.html` já existe (criado pela 001) e a feature não tra
 
 ## Phase 3: User Story 1 - Tentar entrar e saber que o login não existe ainda (Priority: P1) 🎯 MVP
 
-**Goal**: botão "Entrar" logo abaixo da mensagem; o clique revela, logo abaixo dele, "O login ainda não está disponível.".
+**Goal**: botão "Entrar" logo abaixo da mensagem; o clique revela, logo abaixo dele, "Login indisponível no momento.".
 
 **Independent Test**: abrir a dashboard, conferir o botão abaixo da mensagem e a ausência do texto; clicar e conferir o texto exato logo abaixo do botão (passos 2 a 9 do quickstart).
 
 ### Implementation for User Story 1
 
-- [ ] T003 [US1] Em `index.html`, logo depois do `<p>` da mensagem, adicionar um `<div>` na linha 3 da grade (`grid-row: 3`, `align-self: start`, itens centralizados na horizontal) contendo, nesta ordem e sem nenhum outro elemento entre eles, `<button type="button">Entrar</button>` e `<p hidden>O login ainda não está disponível.</p>`. Textos exatos, com acentos, inicial maiúscula e ponto final (FR-001 a FR-005).
+- [ ] T003 [US1] Em `index.html`, logo depois do `<p>` da mensagem, adicionar um `<div>` na linha 3 da grade (`grid-row: 3`, `align-self: start`, itens centralizados na horizontal) contendo, nesta ordem e sem nenhum outro elemento entre eles, `<button type="button">Entrar</button>` e `<p hidden>Login indisponível no momento.</p>`. Textos exatos, com acento em "indisponível", inicial maiúscula e ponto final (FR-001 a FR-005).
 - [ ] T004 [US1] Em `index.html`, estilizar o botão: fundo `#1a1a1a`, rótulo `#e5e5e5`, sem borda, cantos levemente arredondados, `font: inherit`, `padding` com área de toque confortável e `cursor: pointer`; manter o indicador de foco padrão do navegador. Dar ao texto sobre o login `#1a1a1a`, uma pequena margem superior em relação ao botão e quebra de linha. Não definir `display` no texto, para não anular o atributo `hidden` (FR-012).
 - [ ] T005 [US1] Em `index.html`, adicionar um bloco `<script>` no fim do `<body>`, depois do botão, com um único tratador de clique no botão que apenas faz `hidden = false` no texto sobre o login. Sem navegação, `window.open`, `alert`, requisição nem gravação no navegador (FR-004, FR-006, FR-007, FR-008, FR-011).
 - [ ] T006 [US1] Conferir manualmente os passos 2 a 9 do [quickstart.md](./quickstart.md): posição do botão, texto oculto ao abrir, texto exato após o clique, cliques repetidos, ausência de mudança de tela, recarga, teclado (Tab + Enter e Espaço) e nova aba.
@@ -115,8 +115,8 @@ Nenhuma. Todas as tarefas de código editam `index.html`, e as de conferência d
 
 ## Notes
 
-- Pendência aceita pelo dono: a spec da 001 ainda conflita com esta feature (mensagem como único conteúdo, proibição de forma de entrar, página sem JavaScript). Nos pontos em conflito vale a 002. Não alterar a pasta `specs/001-lista-de-convidados`.
+- Pendência aceita pelo dono: a spec da 001 ainda conflita com esta feature (mensagem como único conteúdo da tela, página sem JavaScript). Sobre o FR-005 da 001, o dono avaliou que o aviso de login indisponível não promete login futuro; o ponto é tratado na mesma revisão da 001. Nos pontos em conflito vale a 002. Não alterar a pasta `specs/001-lista-de-convidados`.
 - Fora do escopo: anúncio por leitor de tela, login real, cadastro e qualquer navegação a partir do botão.
 - A constituição do projeto ainda é o modelo sem preencher; não há princípios a aplicar.
-- O `checklists/ux.md` está com os 8 itens desmarcados. O `/speckit-implement` lê esse estado como gate, então a revisão do checklist deve ocorrer antes da implementação.
+- Enquanto houver item desmarcado em `checklists/ux.md`, o `/speckit-implement` o lê como gate; a revisão do checklist deve terminar antes da implementação.
 - Fazer commit após cada tarefa ou grupo lógico.

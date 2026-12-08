@@ -6,7 +6,7 @@
 
 ## Summary
 
-A feature acrescenta três coisas à dashboard da 001: o título "Dashboard" no topo da tela, um botão "Entrar" logo abaixo da mensagem do modo convidado e o texto "O login ainda não está disponível.", que aparece logo abaixo do botão depois do clique.
+A feature acrescenta três coisas à dashboard da 001: o título "Dashboard" no topo da tela, um botão "Entrar" logo abaixo da mensagem do modo convidado e o texto "Login indisponível no momento.", que aparece logo abaixo do botão depois do clique.
 
 A abordagem técnica, pedida pelo dono, é a mais simples possível: tudo no `index.html` da raiz, que já existe, com o CSS embutido e um `<script>` embutido só para o clique. Não há arquivo novo de código, framework, build nem dependência. A conferência é manual, por roteiro.
 
@@ -76,7 +76,7 @@ O comportamento esperado está em [contracts/tela-dashboard.md](./contracts/tela
 2. O `<p>` já existente, com a mensagem do modo convidado, sem alteração de texto.
 3. Um bloco que agrupa o botão e o texto sobre o login:
    - `<button type="button">` com o rótulo "Entrar";
-   - `<p hidden>` com o texto "O login ainda não está disponível.".
+   - `<p hidden>` com o texto "Login indisponível no momento.".
 4. O bloco `<script>`.
 
 **Estilo**:
@@ -105,7 +105,7 @@ O comportamento esperado está em [contracts/tela-dashboard.md](./contracts/tela
 
 ## Pendências conhecidas
 
-- **Conflito com a 001**, já aceito pelo dono na spec: a 001 diz que a mensagem é o único conteúdo da tela e proíbe forma de entrar. Este plano acrescenta um ponto da mesma natureza: o contrato e o plano da 001 dizem que a página não executa JavaScript. Nos pontos em conflito vale a 002; a 001 será revisada depois, na pasta dela, que esta feature não altera.
+- **Conflito com a 001**, já aceito pelo dono na spec: a 001 diz que a mensagem é o único conteúdo da tela (o FR-005 da 001 é tratado na mesma revisão dela, conforme a spec). Este plano acrescenta um ponto da mesma natureza: o contrato e o plano da 001 dizem que a página não executa JavaScript. Nos pontos em conflito vale a 002; a 001 será revisada depois, na pasta dela, que esta feature não altera.
 - **Passos do roteiro da 001 que deixam de valer**: o passo 3 do quickstart da 001 (nada além da mensagem na tela) não é mais atendido pela tela entregue aqui.
 
 ## Complexity Tracking

@@ -17,9 +17,9 @@ De cima para baixo (SC-005):
 | 1 | Título | `Dashboard` | Sempre (FR-009) |
 | 2 | Mensagem do modo convidado | `Você não está logado, pois é um convidado.` | Sempre (definida na 001) |
 | 3 | Botão | `Entrar` | Sempre (FR-001) |
-| 4 | Texto sobre o login | `O login ainda não está disponível.` | Só depois do clique (FR-003, FR-004) |
+| 4 | Texto sobre o login | `Login indisponível no momento.` | Só depois do clique (FR-003, FR-004) |
 
-- Os textos são reproduzidos caractere por caractere: iniciais maiúsculas, acentos em "não", "está" e "disponível", e ponto final no texto sobre o login.
+- Os textos são reproduzidos caractere por caractere: iniciais maiúsculas, acento em "indisponível" e ponto final no texto sobre o login.
 - Não há outro elemento entre a mensagem e o botão (FR-002) nem entre o botão e o texto sobre o login (FR-005).
 - O texto sobre o login aparece no máximo uma vez (FR-006, SC-003).
 

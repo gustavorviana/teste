@@ -15,7 +15,7 @@ A stack vem da 001: página estática em um único `index.html`. O dono pediu o 
 
 ## 2. Como o texto aparece
 
-- **Decision**: O texto "O login ainda não está disponível." já está no HTML, com o atributo `hidden`. O clique faz `hidden = false`.
+- **Decision**: O texto "Login indisponível no momento." já está no HTML, com o atributo `hidden`. O clique faz `hidden = false`.
 - **Rationale**: A operação é idempotente, então qualquer número de cliques deixa o texto visível exatamente uma vez (FR-006, SC-003). O texto fica escrito no HTML, onde a grafia é fácil de conferir (FR-004). Nada é gravado, então recarregar volta ao estado inicial (FR-008).
 - **Alternatives considered**:
   - Criar o elemento por script a cada clique: exigiria uma checagem para não duplicar.
@@ -58,5 +58,5 @@ A stack vem da 001: página estática em um único `index.html`. O dono pediu o 
 
 - **`hidden` e CSS**: uma regra de CSS que defina `display` no texto sobre o login anula o atributo `hidden`. A regra atual de `p` não define `display` e deve continuar assim.
 - **Posição do script**: o bloco `<script>` fica no fim do `<body>`, depois do botão, para que o botão já exista quando o tratador é registrado.
-- **Acentuação**: o arquivo continua em UTF-8, para "não", "está" e "disponível" (FR-004).
+- **Acentuação**: o arquivo continua em UTF-8, para "indisponível" (FR-004).
 - **Conflito com a 001**: o contrato e o plano da 001 dizem que a página não executa JavaScript. Entra na pendência já aceita pelo dono na spec; a 001 é revisada depois, na pasta dela.

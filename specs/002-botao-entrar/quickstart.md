@@ -26,8 +26,8 @@ Escolha uma das formas:
 |---|-------|--------------------|-------|
 | 1 | Abrir a dashboard. | O título "Dashboard" aparece no topo, sem nenhuma ação. | FR-009, SC-001 |
 | 2 | Observar o centro da tela. | A mensagem "Você não está logado, pois é um convidado." está centralizada, na horizontal e na vertical, e o botão "Entrar" está logo abaixo dela, sem nada entre os dois. | FR-001, FR-002, FR-010 |
-| 3 | Procurar o texto sobre o login. | "O login ainda não está disponível." não aparece. | FR-003, SC-004 |
-| 4 | Clicar em "Entrar". | O texto "O login ainda não está disponível." aparece de imediato, logo abaixo do botão, com acentos, inicial maiúscula e ponto final. | FR-004, FR-005, SC-002 |
+| 3 | Procurar o texto sobre o login. | "Login indisponível no momento." não aparece. | FR-003, SC-004 |
+| 4 | Clicar em "Entrar". | O texto "Login indisponível no momento." aparece de imediato, logo abaixo do botão, com acento em "indisponível", inicial maiúscula e ponto final. | FR-004, FR-005, SC-002 |
 | 5 | Observar o resto da tela depois do clique. | A tela é a mesma: título no topo, mensagem ainda centralizada e no mesmo lugar, botão visível. Nenhuma outra tela ou janela foi aberta e o endereço não mudou. | FR-007, FR-010, SC-005 |
 | 6 | Clicar em "Entrar" várias vezes, inclusive bem rápido. | Nada muda: o texto continua visível, uma única vez. | FR-006, SC-003 |
 | 7 | Recarregar a página. | A tela volta ao estado inicial, sem o texto sobre o login. | FR-008, SC-004 |

@@ -11,7 +11,7 @@ Esta feature não tem modelo de dados.
 
 O único estado é passageiro e vive só na página aberta: se o texto sobre o login está visível.
 
-| Estado | Texto "O login ainda não está disponível." |
+| Estado | Texto "Login indisponível no momento." |
 |--------|--------------------------------------------|
 | Inicial | Oculto |
 | Avisado | Visível |

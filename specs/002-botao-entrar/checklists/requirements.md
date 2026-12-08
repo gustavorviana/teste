@@ -35,5 +35,5 @@
 - Validação feita em uma iteração; todos os itens passaram.
 - A seção "Key Entities" foi removida da spec porque a feature não envolve dados.
 - As quatro decisões do dono (relação com a 001, novo clique, recarga e posição do título) estão em Assumptions.
-- A spec da 001 ainda proíbe título, botão e menção ao login. O dono decidiu seguir com a 002 e revisar a 001 depois, na própria 001; a contradição está registrada na spec como pendência conhecida (Clarifications e Assumptions).
+- A spec da 001 ainda diz que a mensagem é o único conteúdo da tela, sem título nem botão (FR-003, SC-002 e cenário de aceite 2 da 001). Sobre o FR-005 da 001, o dono avaliou que o aviso de login indisponível não promete login futuro; o ponto é tratado na mesma revisão da 001. O dono decidiu seguir com a 002 e revisar a 001 depois, na própria 001; a contradição está registrada na spec como pendência conhecida (Clarifications e Assumptions).
 - O acionamento pelo teclado (FR-011) não foi pedido pelo dono e está marcado em Assumptions como padrão adotado.
