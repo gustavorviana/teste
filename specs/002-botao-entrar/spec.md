@@ -8,6 +8,13 @@
 
 **Input**: User description: "Adicionar na dashboard, abaixo da mensagem do modo convidado, um botão \"Entrar\". Ao clicar, aparece logo abaixo o texto \"O login ainda não está disponível.\". A tela ganha também o título \"Dashboard\" no topo."
 
+## Clarifications
+
+### Session 2026-12-08
+
+- Q: A spec da 001 hoje proíbe o que esta feature adiciona. Como você quer resolver essa contradição? → A: Seguir com a 002 e revisar a 001 depois. A 002 avança até a implementação com a contradição registrada como pendência conhecida.
+- Q: Quando o texto "O login ainda não está disponível." aparece, ele deve ser anunciado para quem usa leitor de tela? → A: Não exigir. O texto só precisa aparecer na tela.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Tentar entrar e saber que o login não existe ainda (Priority: P1)
@@ -83,11 +90,13 @@ Uma pessoa abre a dashboard e vê, no topo da tela, o título "Dashboard", que i
 
 ## Assumptions
 
-- A dashboard e a mensagem do modo convidado são da feature `001-lista-de-convidados`. Esta spec descreve apenas o que é novo (título, botão e texto sobre o login) e assume que a spec da 001 permite esses elementos na tela. A revisão da 001 fica com o dono, na própria 001; esta feature não altera a pasta dela.
+- A dashboard e a mensagem do modo convidado são da feature `001-lista-de-convidados`. Esta spec descreve apenas o que é novo (título, botão e texto sobre o login).
+- Pendência conhecida, aceita pelo dono: a spec da 001 ainda proíbe o que esta feature adiciona. O FR-003, o SC-002 e o cenário de aceite 2 da 001 dizem que a mensagem é o único conteúdo da tela, sem título nem botão; o FR-005 da 001 proíbe oferecer forma de entrar ou mencionar que o login existirá. O dono decidiu seguir com a 002 até a implementação e revisar a 001 depois, na própria 001; esta feature não altera a pasta dela. Enquanto a 001 não for revisada, esses itens da 001 não são atendidos pela tela entregue aqui, e nos pontos em conflito vale esta spec.
 - O texto, a grafia e a aparência da mensagem do modo convidado e o fundo cinza claro continuam como definidos na 001.
 - Não existe login. Fora do escopo: login de verdade, cadastro, usuário logado e qualquer navegação a partir do botão "Entrar".
 - Decididos pelo dono: clicar de novo em "Entrar" não muda nada; recarregar a tela volta ao estado inicial; o título fica no topo da tela e a mensagem continua centralizada.
 - O título "Dashboard" desta feature é o título visível na tela. O título da aba do navegador não faz parte desta spec.
 - Tamanho, cor e estilo do título, do botão e do texto sobre o login não foram definidos pelo dono; ficam a cargo do plano, desde que respeitem a legibilidade sobre o fundo cinza claro.
 - O acionamento do botão pelo teclado (FR-011) não foi pedido pelo dono; entra como padrão esperado de qualquer botão.
+- Fora do escopo, por decisão do dono: o anúncio do texto "O login ainda não está disponível." por leitor de tela quando ele aparece. O texto só precisa ficar visível na tela.
 - A constituição do projeto ainda é o modelo sem preencher, portanto não há princípios do projeto aplicados a esta spec.
